@@ -1,0 +1,300 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10101a;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #171725;
+  border-bottom: 1px solid #29293a;
+}
+
+.navbar h2 {
+  color: white;
+}
+
+.navbar h2 span,
+.hero h1 span {
+  color: #a78bfa;
+}
+
+.navbar button {
+  background: #29233f;
+  color: white;
+  border: 1px solid #7656c9;
+  padding: 11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #211b38, #10101a);
+}
+
+.tagline {
+  color: #b49bff;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #aaa;
+}
+
+.hero input {
+  margin-top: 25px;
+  width: 90%;
+  max-width: 500px;
+  padding: 17px;
+  border-radius: 12px;
+  border: 1px solid #48405f;
+  background: #242437;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.hero input:focus {
+  border-color: #a78bfa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-title p {
+  color: #aaa;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 25px;
+}
+
+.movie-card {
+  background: #1b1b2b;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  border: 1px solid #29293a;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+  border-color: #9270e9;
+}
+
+.poster {
+  position: relative;
+  height: 270px;
+}
+
+.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorite {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  border-radius: 50%;
+  background: #171725;
+  padding: 9px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.movie-info {
+  padding: 15px;
+}
+
+.movie-info h3 {
+  margin: 0 0 8px;
+}
+
+.movie-info p {
+  color: #999;
+  font-size: 13px;
+}
+
+.movie-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.movie-bottom span {
+  color: #ffd166;
+}
+
+.movie-bottom button {
+  border: none;
+  background: #7656c9;
+  color: white;
+  padding: 8px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  padding: 50px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #000b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #202033;
+  border-radius: 18px;
+  padding: 25px;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-content img {
+  width: 150px;
+  border-radius: 12px;
+}
+
+.modal-content p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background: #38334e;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 9px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #171725;
+  color: #999;
+}
+
+@media (max-width: 500px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .navbar {
+    padding: 0 15px;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .movies-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .poster {
+    height: 220px;
+  }
+
+  .section-title h2 {
+    font-size: 19px;
+  }
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.categories button {
+  padding: 10px 18px;
+  border: 1px solid #48405f;
+  border-radius: 20px;
+  background: #242437;
+  color: white;
+  cursor: pointer;
+}
+
+.categories button.active,
+.categories button:hover {
+  background: #7656c9;
+  border-color: #7656c9;
+}
+
+.section-title select {
+  background: #242437;
+  color: white;
+  border: 1px solid #48405f;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.count {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.modal-content .reset {
+  background: #7656c9;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
